@@ -1,0 +1,8 @@
+.nojekyll
+404.html
+about/index.html
+feed.xml
+index.html
+posts/the-sentence-in-paragraph-seven/index.html
+robots.txt
+style.css
