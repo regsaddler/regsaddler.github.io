@@ -1,8 +1,8 @@
-.nojekyll
-404.html
-about/index.html
-feed.xml
-index.html
-posts/the-sentence-in-paragraph-seven/index.html
-robots.txt
-style.css
+01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b  .nojekyll
+fa9578601d1fb54a815a1dea6c0fd0c0e417f1a1935cd1b300dedfc967a87705  404.html
+137bac8b20edf5f1b89ce8eb85362ae6718ca4b074c4d8b4d7af6fcb6ef210c8  about/index.html
+00ba42bff6d5b002a59b6d80519186eac6eb3c97c90fe9113c5d311cecb927aa  feed.xml
+d81555c8ba0991ae636de843e0e6088e0212d014c238532d9e5db87c22168f3e  index.html
+8f13525cf2d81148220c86a665bafdb091cc9f2077c7a5150ee05298540616e8  posts/the-sentence-in-paragraph-seven/index.html
+16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95  robots.txt
+a00e34460539c8b998c394d17ba00f2af7b58c185b7a00cc9f22a0bed39a5bf1  style.css
